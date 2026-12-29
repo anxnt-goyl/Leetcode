@@ -28,12 +28,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/anxnt-goyl/Leetcode/tree/master/0001-two-sum) |
 | [0063-unique-paths-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0078-subsets](https://github.com/anxnt-goyl/Leetcode/tree/master/0078-subsets) |
+| [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anxnt-goyl/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/anxnt-goyl/Leetcode/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
 ## Math
 |  |
 | ------- |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anxnt-goyl/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Two Pointers
