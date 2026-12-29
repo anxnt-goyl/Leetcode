@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/anxnt-goyl/Leetcode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/anxnt-goyl/Leetcode/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0078-subsets](https://github.com/anxnt-goyl/Leetcode/tree/master/0078-subsets) |
 | [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/anxnt-goyl/Leetcode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/anxnt-goyl/Leetcode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/anxnt-goyl/Leetcode/tree/master/0242-valid-anagram) |
 ## Math
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/anxnt-goyl/Leetcode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/anxnt-goyl/Leetcode/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -69,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/anxnt-goyl/Leetcode/tree/master/0022-generate-parentheses) |
+| [0049-group-anagrams](https://github.com/anxnt-goyl/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/anxnt-goyl/Leetcode/tree/master/0242-valid-anagram) |
 ## Dynamic Programming
 |  |
