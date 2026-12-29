@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/anxnt-goyl/Leetcode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/anxnt-goyl/Leetcode/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/anxnt-goyl/Leetcode/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anxnt-goyl/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Two Pointers
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/anxnt-goyl/Leetcode/tree/master/0022-generate-parentheses) |
+| [0242-valid-anagram](https://github.com/anxnt-goyl/Leetcode/tree/master/0242-valid-anagram) |
 ## Dynamic Programming
 |  |
 | ------- |
