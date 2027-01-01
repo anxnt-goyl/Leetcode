@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/anxnt-goyl/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/anxnt-goyl/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/anxnt-goyl/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/anxnt-goyl/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/anxnt-goyl/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/anxnt-goyl/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/anxnt-goyl/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/anxnt-goyl/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Math
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/anxnt-goyl/Leetcode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/anxnt-goyl/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/anxnt-goyl/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/anxnt-goyl/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -134,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anxnt-goyl/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/anxnt-goyl/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
@@ -151,4 +155,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anxnt-goyl/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
