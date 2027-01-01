@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0078-subsets](https://github.com/anxnt-goyl/Leetcode/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/anxnt-goyl/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0152-maximum-product-subarray](https://github.com/anxnt-goyl/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/anxnt-goyl/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/anxnt-goyl/Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0229-majority-element-ii) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/anxnt-goyl/Leetcode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/anxnt-goyl/Leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/anxnt-goyl/Leetcode/tree/master/0063-unique-paths-ii) |
+| [0152-maximum-product-subarray](https://github.com/anxnt-goyl/Leetcode/tree/master/0152-maximum-product-subarray) |
 ## Backtracking
 |  |
 | ------- |
